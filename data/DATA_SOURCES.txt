@@ -1,0 +1,25 @@
+DATA SOURCES
+============
+
+1. matrix_pendoLAVORO_2021.txt (official name, unchanged)
+   Content:   commuters between Italian municipalities for work, 31 December 2021.
+              It covers all 107 provinces that existed in 2021.
+   Source:    Istat, "Matrice di pendolarismo per lavoro", permanent census 2021
+   Page:      https://www.istat.it/notizia/matrice-di-pendolarismo-per-lavoro/
+   Data:      https://esploradati.istat.it/databrowser/#/it/censpop/categories/IT1,Z1200CPA,1.0/MATRICE_PEND
+   Variables: Prov_res    province of residence
+              Procom_res  municipality of residence (not used)
+              Prov_lav    province of work
+              Procom_lav  municipality of work (not used)
+              Pendolari   number of commuters
+
+2. provinces.csv (renamed, content unchanged)
+   Content:   codes and names of the Italian provinces
+   Source:    Istat, codes of territorial units
+   Link:      https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/
+   Variables: Codice Provincia (storico), Provincia/Uts
+
+NOTE
+
+The provinces file uses the new Sardinian provinces, while the matrix uses those of
+2021. The five names missing from the file are added in R/functions.R.
